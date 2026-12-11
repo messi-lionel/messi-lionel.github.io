@@ -1,5 +1,7 @@
 title: "Lionel Messi FC"
 email: lionelmessi.help@gmail.com
+# Paste your deployed Google Apps Script Web App URL below to enable the contact form
+contact_script_url: "https://script.google.com/macros/s/AKfycbwe-mNe5cqjmZBF5MVqYV5ELoXoTjfmnMddxiSnSym0p1pjfQb4NXAcSJpKKAah308S/exec"
 timezone: UTC
 baseurl: ""
 permalink: "/:title/"
